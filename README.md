@@ -7,6 +7,7 @@ Privacy policies for PythonJs Org Android apps, hosted via GitHub Pages.
 | App | Package ID | Privacy Policy URL |
 |-----|------------|-------------------|
 | SIP, Loan EMI & FD Calculator | org.pythonjs.fincalc | [View](https://pythonjsorg.github.io/python-js-policies/fin-calc-privacy/) |
+| Rangoli Ludo | com.rangoliludo.game | [View](https://pythonjsorg.github.io/python-js-policies/rangoli-ludo-privacy/) |
 
 ## Adding a New App
 
